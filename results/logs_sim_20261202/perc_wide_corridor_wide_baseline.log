@@ -1,0 +1,175 @@
+[INFO] [launch]: All log files can be found below /home/maki/.ros/log/2026-12-02-02-28-26-218783-maki-Precision-5540-53318
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz_human_mover-1]: process started with pid [53320]
+[INFO] [lidar_human_detector-2]: process started with pid [53322]
+[INFO] [human_tracker-3]: process started with pid [53324]
+[INFO] [tracker_eval-4]: process started with pid [53326]
+[INFO] [yield_decision-5]: process started with pid [53328]
+[INFO] [aruco_detector-6]: process started with pid [53330]
+[INFO] [web_dashboard-7]: process started with pid [53332]
+[human_tracker-3] [INFO] [1796153308.076644984] [human_tracker]: Tracker nghe: ['/hri/humans/detections_lidar']
+[web_dashboard-7] [INFO] [1796153308.223199010] [web_dashboard]: Web App: http://localhost:8080
+[tracker_eval-4] [INFO] [1796153308.672721605] [tracker_eval]: chưa có dữ liệu (cần /hri/humans, /hri/humans_ground_truth, TF map->base_link)
+[lidar_human_detector-2] [INFO] [1796153308.875153568] [lidar_human_detector]: Nhận map 270x180 – bật lọc vật cản tĩnh
+[lidar_human_detector-2] [WARN] [1796153308.999391312] [lidar_human_detector]: chưa có TF map <- turtlebot4/rplidar_link/rplidar: Could not find a connection between 'map' and 'turtlebot4/rplidar_link/rplidar' because they are not part of the same tree.Tf has two or more unconnected trees.
+[yield_decision-5] [INFO] [1796153310.189187884] [yield_decision]: CONTINUE: không có xung đột
+[gz_human_mover-1] [INFO] [1796153311.135006916] [gz_human_mover]: spawn human_user tại (1.50, 2.20): OK
+[gz_human_mover-1] [INFO] [1796153311.616141358] [gz_human_mover]: spawn human_walker tại (7.50, 3.20): OK
+[gz_human_mover-1] [INFO] [1796153312.956293464] [gz_human_mover]: Kịch bản "wide_corridor": human_user, human_walker – chờ robot vào vùng (1.2, 1.6, 1.0)
+[gz_human_mover-1] [WARN] [1796153312.958948647] [gz_human_mover]: chưa nhận odometry của ['human_user', 'human_walker'] (model chưa spawn?)
+[tracker_eval-4] [INFO] [1796153323.122190077] [tracker_eval]: recall 100.00% | RMSE vị trí 0.098 m | sai số vận tốc TB 0.000 m/s | ID switch 0 | track thừa/chu kỳ 0.00 (57 lượt người thấy được, 57 chu kỳ)
+[tracker_eval-4] [INFO] [1796153340.517304178] [tracker_eval]: recall 82.17% | RMSE vị trí 0.088 m | sai số vận tốc TB 0.009 m/s | ID switch 1 | track thừa/chu kỳ 0.00 (157 lượt người thấy được, 157 chu kỳ)
+[yield_decision-5] [INFO] [1796153348.992894765] [yield_decision]: AVOID: xung đột với #3 (d_min 1.18 m), khe trống 3.20 m đủ đi vòng
+[gz_human_mover-1] [INFO] [1796153355.419049636] [gz_human_mover]: Bắt đầu kịch bản (robot đã vào vùng kích hoạt)
+[tracker_eval-4] [INFO] [1796153358.621885040] [tracker_eval]: recall 82.88% | RMSE vị trí 0.080 m | sai số vận tốc TB 0.012 m/s | ID switch 2 | track thừa/chu kỳ 0.00 (257 lượt người thấy được, 257 chu kỳ)
+[yield_decision-5] [INFO] [1796153362.244701889] [yield_decision]: YIELD: người #3 ở phía trước quá gần (0.69 m)
+[yield_decision-5] [INFO] [1796153366.322152396] [yield_decision]: CLEAR_TO_RESUME: lối đi thông thoáng 2.0 s -> tiếp tục nhiệm vụ
+[yield_decision-5] [INFO] [1796153369.275527909] [yield_decision]: AVOID: xung đột với #3 (d_min 0.63 m), khe trống 1.88 m đủ đi vòng
+[yield_decision-5] [INFO] [1796153369.999858214] [yield_decision]: YIELD: người #4 đổi hướng đột ngột, quá gần (0.35 m) -> dừng an toàn
+[tracker_eval-4] [INFO] [1796153375.769163771] [tracker_eval]: recall 90.18% | RMSE vị trí 0.088 m | sai số vận tốc TB 0.040 m/s | ID switch 2 | track thừa/chu kỳ 0.03 (448 lượt người thấy được, 357 chu kỳ)
+[yield_decision-5] [INFO] [1796153375.774123384] [yield_decision]: CLEAR_TO_RESUME: lối đi thông thoáng 2.0 s -> tiếp tục nhiệm vụ
+[yield_decision-5] [INFO] [1796153377.819341754] [yield_decision]: CONTINUE: không có xung đột
+[tracker_eval-4] [INFO] [1796153390.860352672] [tracker_eval]: recall 93.21% | RMSE vị trí 0.081 m | sai số vận tốc TB 0.031 m/s | ID switch 2 | track thừa/chu kỳ 0.02 (648 lượt người thấy được, 457 chu kỳ)
+[aruco_detector-6] [WARN] [1796153401.900604636] [aruco_detector]: không có TF map <- oakd_rgb_camera_optical_frame (Lookup would require extrapolation into the future.  Requested time 96.495000 but the latest data is at time 96.492000, when looking up transform from frame [oakd_rgb_camera_optical_frame] to frame [map]); phát theo frame camera
+[tracker_eval-4] [INFO] [1796153407.401047174] [tracker_eval]: recall 94.44% | RMSE vị trí 0.079 m | sai số vận tốc TB 0.030 m/s | ID switch 2 | track thừa/chu kỳ 0.12 (792 lượt người thấy được, 557 chu kỳ)
+[tracker_eval-4] [INFO] [1796153419.868115131] [tracker_eval]: recall 94.44% | RMSE vị trí 0.079 m | sai số vận tốc TB 0.030 m/s | ID switch 2 | track thừa/chu kỳ 0.21 (792 lượt người thấy được, 657 chu kỳ)
+[tracker_eval-4] [INFO] [1796153428.227552266] [tracker_eval]: recall 94.44% | RMSE vị trí 0.079 m | sai số vận tốc TB 0.030 m/s | ID switch 2 | track thừa/chu kỳ 0.19 (792 lượt người thấy được, 721 chu kỳ)
+[tracker_eval-4] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+[gz_human_mover-1] Traceback (most recent call last):
+[gz_human_mover-1]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/build/hri_perception/hri_perception/gz_human_mover.py", line 229, in main
+[gz_human_mover-1]     rclpy.spin(node)
+[gz_human_mover-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[gz_human_mover-1]     executor.spin_once()
+[gz_human_mover-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+[gz_human_mover-1]     self._spin_once_impl(timeout_sec)
+[gz_human_mover-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 801, in _spin_once_impl
+[gz_human_mover-1]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[gz_human_mover-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 784, in wait_for_ready_callbacks
+[gz_human_mover-1]     return next(self._cb_iter)
+[gz_human_mover-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 685, in _wait_for_ready_callbacks
+[gz_human_mover-1]     raise ExternalShutdownException()
+[gz_human_mover-1] rclpy.executors.ExternalShutdownException
+[gz_human_mover-1] 
+[gz_human_mover-1] During handling of the above exception, another exception occurred:
+[gz_human_mover-1] 
+[gz_human_mover-1] Traceback (most recent call last):
+[gz_human_mover-1]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/lib/hri_perception/gz_human_mover", line 33, in <module>
+[gz_human_mover-1]     sys.exit(load_entry_point('hri-perception', 'console_scripts', 'gz_human_mover')())
+[gz_human_mover-1]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/build/hri_perception/hri_perception/gz_human_mover.py", line 234, in main
+[gz_human_mover-1]     node.destroy_node()
+[gz_human_mover-1]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/build/hri_perception/hri_perception/gz_human_mover.py", line 214, in destroy_node
+[gz_human_mover-1]     self.cmd_pubs[n].publish(Twist())
+[gz_human_mover-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 70, in publish
+[gz_human_mover-1]     self.__publisher.publish(msg)
+[gz_human_mover-1] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:389
+[yield_decision-5] Traceback (most recent call last):
+[yield_decision-5]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/lib/hri_perception/yield_decision", line 33, in <module>
+[yield_decision-5]     sys.exit(load_entry_point('hri-perception', 'console_scripts', 'yield_decision')())
+[yield_decision-5]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/build/hri_perception/hri_perception/yield_decision.py", line 171, in main
+[yield_decision-5]     rclpy.spin(node)
+[yield_decision-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[yield_decision-5]     executor.spin_once()
+[yield_decision-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+[yield_decision-5]     self._spin_once_impl(timeout_sec)
+[yield_decision-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 801, in _spin_once_impl
+[yield_decision-5]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[yield_decision-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 784, in wait_for_ready_callbacks
+[yield_decision-5]     return next(self._cb_iter)
+[yield_decision-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 657, in _wait_for_ready_callbacks
+[yield_decision-5]     wait_set = _rclpy.WaitSet(
+[yield_decision-5] rclpy._rclpy_pybind11.RCLError: failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130
+[lidar_human_detector-2] Traceback (most recent call last):
+[lidar_human_detector-2]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/lib/hri_perception/lidar_human_detector", line 33, in <module>
+[lidar_human_detector-2]     sys.exit(load_entry_point('hri-perception', 'console_scripts', 'lidar_human_detector')())
+[lidar_human_detector-2]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/build/hri_perception/hri_perception/lidar_human_detector.py", line 107, in main
+[lidar_human_detector-2]     rclpy.spin(node)
+[lidar_human_detector-2]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[lidar_human_detector-2]     executor.spin_once()
+[lidar_human_detector-2]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+[lidar_human_detector-2]     self._spin_once_impl(timeout_sec)
+[lidar_human_detector-2]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 801, in _spin_once_impl
+[lidar_human_detector-2]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[lidar_human_detector-2]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 784, in wait_for_ready_callbacks
+[lidar_human_detector-2]     return next(self._cb_iter)
+[lidar_human_detector-2]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 685, in _wait_for_ready_callbacks
+[lidar_human_detector-2]     raise ExternalShutdownException()
+[lidar_human_detector-2] rclpy.executors.ExternalShutdownException
+[human_tracker-3] Traceback (most recent call last):
+[human_tracker-3]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/lib/hri_perception/human_tracker", line 33, in <module>
+[human_tracker-3]     sys.exit(load_entry_point('hri-perception', 'console_scripts', 'human_tracker')())
+[human_tracker-3]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/build/hri_perception/hri_perception/human_tracker.py", line 68, in main
+[human_tracker-3]     rclpy.spin(node)
+[human_tracker-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[human_tracker-3]     executor.spin_once()
+[human_tracker-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+[human_tracker-3]     self._spin_once_impl(timeout_sec)
+[human_tracker-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 801, in _spin_once_impl
+[human_tracker-3]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[human_tracker-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 784, in wait_for_ready_callbacks
+[human_tracker-3]     return next(self._cb_iter)
+[human_tracker-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 685, in _wait_for_ready_callbacks
+[human_tracker-3]     raise ExternalShutdownException()
+[human_tracker-3] rclpy.executors.ExternalShutdownException
+[tracker_eval-4] Traceback (most recent call last):
+[tracker_eval-4]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/lib/hri_perception/tracker_eval", line 33, in <module>
+[tracker_eval-4]     sys.exit(load_entry_point('hri-perception', 'console_scripts', 'tracker_eval')())
+[tracker_eval-4]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/build/hri_perception/hri_perception/tracker_eval.py", line 99, in main
+[tracker_eval-4]     rclpy.spin(node)
+[tracker_eval-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[tracker_eval-4]     executor.spin_once()
+[tracker_eval-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+[tracker_eval-4]     self._spin_once_impl(timeout_sec)
+[tracker_eval-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 801, in _spin_once_impl
+[tracker_eval-4]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[tracker_eval-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 784, in wait_for_ready_callbacks
+[tracker_eval-4]     return next(self._cb_iter)
+[tracker_eval-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 685, in _wait_for_ready_callbacks
+[tracker_eval-4]     raise ExternalShutdownException()
+[tracker_eval-4] rclpy.executors.ExternalShutdownException
+[aruco_detector-6] Traceback (most recent call last):
+[aruco_detector-6]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/lib/hri_perception/aruco_detector", line 33, in <module>
+[aruco_detector-6]     sys.exit(load_entry_point('hri-perception', 'console_scripts', 'aruco_detector')())
+[aruco_detector-6]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/build/hri_perception/hri_perception/aruco_detector.py", line 127, in main
+[aruco_detector-6]     rclpy.spin(node)
+[aruco_detector-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[aruco_detector-6]     executor.spin_once()
+[aruco_detector-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+[aruco_detector-6]     self._spin_once_impl(timeout_sec)
+[aruco_detector-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 809, in _spin_once_impl
+[aruco_detector-6]     raise handler.exception()
+[aruco_detector-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/task.py", line 309, in _execute_coroutine_step
+[aruco_detector-6]     result = coro.send(None)
+[aruco_detector-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 488, in handler
+[aruco_detector-6]     await call_coroutine(entity, arg)
+[aruco_detector-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 407, in _execute_subscription
+[aruco_detector-6]     await await_or_execute(sub.callback, msg)
+[aruco_detector-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+[aruco_detector-6]     return callback(*args)
+[aruco_detector-6]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/build/hri_perception/hri_perception/aruco_detector.py", line 110, in _on_image
+[aruco_detector-6]     self.pub.publish(det)
+[aruco_detector-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 70, in publish
+[aruco_detector-6]     self.__publisher.publish(msg)
+[aruco_detector-6] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:389
+[web_dashboard-7] Traceback (most recent call last):
+[web_dashboard-7]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/lib/hri_perception/web_dashboard", line 33, in <module>
+[web_dashboard-7]     sys.exit(load_entry_point('hri-perception', 'console_scripts', 'web_dashboard')())
+[web_dashboard-7]   File "/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/build/hri_perception/hri_perception/web_dashboard.py", line 233, in main
+[web_dashboard-7]     rclpy.spin(node)
+[web_dashboard-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[web_dashboard-7]     executor.spin_once()
+[web_dashboard-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+[web_dashboard-7]     self._spin_once_impl(timeout_sec)
+[web_dashboard-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 801, in _spin_once_impl
+[web_dashboard-7]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[web_dashboard-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 784, in wait_for_ready_callbacks
+[web_dashboard-7]     return next(self._cb_iter)
+[web_dashboard-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 685, in _wait_for_ready_callbacks
+[web_dashboard-7]     raise ExternalShutdownException()
+[web_dashboard-7] rclpy.executors.ExternalShutdownException
+[ERROR] [gz_human_mover-1]: process has died [pid 53320, exit code 1, cmd '/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/lib/hri_perception/gz_human_mover --ros-args --params-file /home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/share/hri_perception/config/perception.yaml --params-file /tmp/launch_params_n8jwunm9 --params-file /tmp/launch_params_2v_8yuh2 -r /clock:=/clock_throttled'].
+[ERROR] [yield_decision-5]: process has died [pid 53328, exit code 1, cmd '/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/lib/hri_perception/yield_decision --ros-args --params-file /home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/share/hri_perception/config/perception.yaml --params-file /tmp/launch_params_manc29o4 --params-file /tmp/launch_params_32fpgi94 -r /clock:=/clock_throttled'].
+[ERROR] [human_tracker-3]: process has died [pid 53324, exit code 1, cmd '/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/lib/hri_perception/human_tracker --ros-args --params-file /home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/share/hri_perception/config/perception.yaml --params-file /tmp/launch_params_7ncx5x51 --params-file /tmp/launch_params_ttydr8pb -r /clock:=/clock_throttled'].
+[ERROR] [tracker_eval-4]: process has died [pid 53326, exit code 1, cmd '/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/lib/hri_perception/tracker_eval --ros-args --params-file /tmp/launch_params_bfwvd07v -r /clock:=/clock_throttled'].
+[ERROR] [lidar_human_detector-2]: process has died [pid 53322, exit code 1, cmd '/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/lib/hri_perception/lidar_human_detector --ros-args --params-file /home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/share/hri_perception/config/perception.yaml --params-file /tmp/launch_params_nxts06th -r /clock:=/clock_throttled'].
+[ERROR] [aruco_detector-6]: process has died [pid 53330, exit code 1, cmd '/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/lib/hri_perception/aruco_detector --ros-args --params-file /home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/share/hri_perception/config/perception.yaml --params-file /tmp/launch_params_hne_qzbv -r /clock:=/clock_throttled'].
+[ERROR] [web_dashboard-7]: process has died [pid 53332, exit code 1, cmd '/home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/lib/hri_perception/web_dashboard --ros-args --params-file /home/maki/Downloads/turtlebot_simulation/hri_final/ros2_ws/install/hri_perception/share/hri_perception/config/perception.yaml --params-file /tmp/launch_params_l65r7xot -r /clock:=/clock_throttled'].

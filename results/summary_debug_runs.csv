@@ -1,0 +1,47 @@
+label,success,time_s,min_human_distance_m,stops,yield_time_s,resume_delay_s
+proposed_narrow,True,51.9,0.21,1,2.7,[0.21]
+proposed_narrow,True,63.2,0.45,4,15.4,"[0.61, 0.19, 0.21, 0.19]"
+proposed_narrow,True,48.0,0.88,0,0.0,[]
+proposed_narrow_amcl,False,180.1,0.67,6,14.9,"[0.19, 0.19, 0.21, 1.3, 68.79]"
+proposed_narrow_amcl,False,180.0,0.36,1,4.8,[1.09]
+proposed_narrow_amcl,True,58.0,0.4,1,10.0,[0.21]
+proposed_narrow_amcl,True,57.0,0.34,1,9.0,[0.21]
+proposed_narrow_amcl,True,58.8,0.38,1,9.9,[0.19]
+proposed_narrow,True,58.1,0.44,1,10.2,[0.21]
+proposed_narrow,True,58.2,0.44,1,10.2,[0.19]
+proposed_narrow_amcl,True,57.9,0.25,1,2.2,[0.08]
+proposed_narrow_amcl,True,62.3,1.06,1,3.9,[0.11]
+proposed_narrow_amcl,True,58.3,0.4,1,10.1,[0.21]
+proposed_narrow,True,61.4,1.14,1,4.3,[0.08]
+proposed_narrow,True,59.6,1.07,1,2.4,[0.08]
+proposed_narrow_amcl,True,95.4,1.23,2,6.6,"[0.1, 0.1]"
+proposed_narrow_amcl,True,58.0,0.53,1,2.8,[0.1]
+proposed_narrow_amcl,True,57.5,0.34,1,9.7,[0.19]
+proposed_narrow,True,58.5,1.08,1,4.3,[0.08]
+proposed_narrow,True,77.8,1.53,1,3.0,[0.1]
+proposed_narrow_amcl,True,27.5,0.88,1,10.7,[0.8]
+proposed_narrow_amcl,False,180.0,1.24,1,9.7,[0.19]
+proposed_narrow_amcl,True,26.5,0.99,1,9.8,[]
+proposed_narrow,True,63.1,1.17,1,9.9,[2.1]
+proposed_narrow,False,180.0,1.23,1,10.0,[0.19]
+proposed_narrow_amcl,True,89.2,1.23,2,12.2,"[0.21, 0.1]"
+proposed_narrow_amcl,True,87.3,1.24,1,9.5,[0.21]
+proposed_narrow_amcl,True,116.6,1.35,1,10.5,[0.19]
+proposed_narrow,True,62.9,1.09,1,10.0,[1.99]
+proposed_narrow,False,180.1,1.28,1,9.7,[0.21]
+proposed_narrow,True,63.4,1.28,1,9.8,[1.89]
+proposed_narrow_amcl,False,180.0,1.37,1,10.5,[0.19]
+proposed_narrow_amcl,True,87.7,1.25,1,9.7,[0.08]
+proposed_narrow_amcl,True,90.0,1.14,1,9.9,[0.11]
+proposed_narrow,True,61.2,1.13,1,9.9,[0.61]
+proposed_narrow,True,61.3,1.33,1,10.0,[0.69]
+proposed_narrow,True,96.3,1.28,1,9.9,[0.59]
+proposed_narrow_amcl,False,180.0,1.16,2,13.2,"[0.08, 0.08]"
+proposed_narrow_amcl,False,180.1,1.23,1,2.4,[0.08]
+proposed_narrow,True,87.1,1.29,1,10.0,[0.5]
+proposed_narrow,True,88.1,1.27,1,9.6,[0.59]
+proposed_narrow,True,81.8,1.29,1,9.9,[0.61]
+proposed_wide,True,73.6,0.43,4,19.6,"[2.8, 0.08, 0.08, 0.59]"
+proposed_wide,True,51.8,0.33,3,8.8,"[0.1, 0.69, 0.7]"
+proposed_wide,True,52.4,0.51,1,7.5,[0.3]
+proposed_wide_headon,True,47.2,0.69,2,4.8,"[0.19, 0.21]"

@@ -1,0 +1,13 @@
+label,success,time_s,min_human_distance_m,stops,yield_time_s,resume_delay_s
+proposed_narrow_corner_tb4,True,47.5,2.93,0,0.0,[]
+proposed_narrow_corner_tb4,True,47.7,2.93,0,0.0,[]
+proposed_narrow_corner_sim,True,47.9,2.93,0,0.0,[]
+proposed_narrow_corner_sim,True,47.8,2.93,0,0.0,[]
+proposed_narrow_corner2_tb4_stage1,True,16.4,2.93,0,0.0,[]
+proposed_narrow_corner2_tb4,True,31.8,5.2,0,0.0,[]
+proposed_narrow_corner2_tb4_stage1,True,16.4,2.93,0,0.0,[]
+proposed_narrow_corner2_tb4,True,31.9,5.19,0,0.0,[]
+proposed_narrow_corner2_sim_stage1,True,16.2,2.93,0,0.0,[]
+proposed_narrow_corner2_sim,True,32.0,5.11,0,0.0,[]
+proposed_narrow_corner2_sim_stage1,True,16.3,2.93,0,0.0,[]
+proposed_narrow_corner2_sim,True,32.5,5.11,0,0.0,[]

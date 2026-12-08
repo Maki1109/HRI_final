@@ -1,0 +1,24 @@
+# colcon
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Thư viện tuỳ chọn do scripts/setup_extras.sh cài (vosk, mediapipe, model giọng nói)
+.pydeps/
+
+# Dữ liệu chạy thử nghiệm lớn: log từng node, rosbag
+results/logs/
+bags/
+
+# Tài liệu nội bộ của nhóm
+Kế hoạch triển khai dự án.pdf
+
+# Linh tinh
+*.swp
+.vscode/
+.idea/

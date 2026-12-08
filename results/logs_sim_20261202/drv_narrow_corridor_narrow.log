@@ -1,0 +1,5 @@
+[INFO] [1796151400.222622509] [yield_test_driver]: Undock...
+[INFO] [1796151416.898922836] [yield_test_driver]: Bắt đầu lộ trình [(2.4, -3.43), (7.5, -3.43), (8.6, -1.0)] (react_to_yield=True)
+[INFO] [1796151444.281170555] [yield_test_driver]: >>> YIELD: dừng – người #4 đi tới, t*=5.7 s (khe trống 0.14 m không đủ) -> dừng nhường đường
+[INFO] [1796151450.695568583] [yield_test_driver]: >>> CLEAR_TO_RESUME: tiếp tục lộ trình từ waypoint 0
+[INFO] [1796151511.472046483] [yield_test_driver]: KẾT QUẢ: {'label': 'proposed_narrow', 'success': True, 'time_s': 57.0, 'min_human_distance_m': 0.87, 'stops': 1, 'yield_time_s': 3.5, 'resume_delay_s': [1.3]}

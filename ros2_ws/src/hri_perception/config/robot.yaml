@@ -1,0 +1,44 @@
+# Ghi đè cho TurtleBot 4 THẬT. Sửa user_xy / zones / labels / marker_size theo lab thật (xem docs).
+# Mặc định perception_robot.launch.py dùng oakd_nn:=laptop: rgb_person_detector chạy MobileNet-SSD trên laptop từ ảnh
+# nén của camera, launch tự đặt input_topic /hri/oakd/detections_2d và nn_input_size [0, 0] cho oakd_human_detector.
+rgb_person_detector:
+  ros__parameters:
+    image_topic: /oakd/rgb/preview/image_raw/compressed
+    min_score: 0.5
+    threads: 2
+
+oakd_human_detector:
+  ros__parameters:
+    # rgb_lidar: OAK-D chỉ chạy NN trên ảnh màu (khung 2D /oakd/nn/detections), khoảng cách lấy từ /scan.
+    # spatial:   RGBD + spatial NN (/oakd/nn/spatial_detections) – chỉ dùng khi camera có nguồn riêng,
+    #            vì trên robot này RGBD + NN làm Pi báo USB over-current (đã thử 12/2026).
+    mode: rgb_lidar
+    person_labels: ['15', 'person']   # MobileNet-SSD (VOC): 15 = person
+    min_score: 0.5
+    max_range: 6.0
+    nn_input_size: [300, 300]         # khung NN (mobilenet 300x300) -> quy về ảnh preview 250x250 của camera_info
+    hfov_deg: 0.0                     # 0 = dùng K trong /oakd/rgb/preview/camera_info; đặt số nếu đo thấy lệch góc
+    center_frac: 0.5                  # chỉ lấy tia LiDAR ở nửa giữa khung (tránh tường/vật hai bên người)
+    max_scan_dt: 0.3
+    debug: false                      # true: in góc + khoảng cách mỗi người (dùng khi hiệu chỉnh)
+
+lidar_human_detector:
+  ros__parameters:
+    confidence: 0.5            # LiDAR dễ nhầm chân bàn -> tin ít hơn OAK-D
+    static_tol: 0.2            # AMCL robot thật lệch ~0.05–0.15 m
+
+human_tracker:
+  ros__parameters:
+    confirm_hits: 4
+    source_meas_std.oakd: 0.25
+
+aruco_detector:
+  ros__parameters:
+    marker_size: 0.15          # đo lại cạnh ô đen sau khi in!
+    box_depth: 0.0             # đo độ sâu hộp thật (m) để /hri/package là tâm hộp; 0 = vị trí mặt marker
+    labels: ['7:jetson']
+
+web_dashboard:
+  ros__parameters:
+    user_xy: [1.5, 2.2]        # vị trí bàn người dùng trên bản đồ lab thật
+    zones: ['Lab:-100:-100:100:100']

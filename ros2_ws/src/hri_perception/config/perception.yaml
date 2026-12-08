@@ -1,0 +1,47 @@
+# Tham số chung (sim). Robot thật: config/robot.yaml ghi đè.
+lidar_human_detector:
+  ros__parameters:
+    range_max: 6.0
+    w_min: 0.08
+    w_max: 0.75
+    static_tol: 0.18           # m; >= sai số định vị (AMCL ~0.1 m) để tường không thành "người"
+    static_max_fraction: 0.4
+    confidence: 0.7
+
+human_tracker:
+  ros__parameters:
+    rate: 10.0
+    confirm_hits: 3
+    max_missing_s: 1.5
+    gate_euclid: 1.0
+    accel_std: 1.5
+
+yield_decision:
+  ros__parameters:
+    rate: 10.0
+    nominal_speed: 0.26        # = max_vel_x của Nav2 TurtleBot 4
+    conflict_distance: 1.2
+    stop_distance: 0.7
+    yield_distance: 2.5
+    yield_ttca: 6.0
+    passing_distance: 0.5
+    robot_width: 0.36
+    clear_time: 2.0
+    blocked_timeout: 20.0
+    slow_speed: 0.12
+
+aruco_detector:
+  ros__parameters:
+    image_topic: /oakd/rgb/preview/image_raw
+    camera_info_topic: /oakd/rgb/preview/camera_info
+    dictionary: 6X6_50
+    marker_size: 0.3           # cạnh ô đen của marker trên kiện hàng sim (m)
+    box_depth: 0.4             # hộp sim 0.4 m -> /hri/package là tâm hộp
+    labels: ['7:jetson']
+    min_hits: 3
+
+web_dashboard:
+  ros__parameters:
+    port: 8080
+    user_xy: [1.5, 2.2]
+    zones: ['Workspace:-2:-4:3:4', 'Hành lang:3:-4:7:4', 'Storage Room:7:-4:10.5:4']

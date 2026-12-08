@@ -1,0 +1,3 @@
+[INFO] [1796152885.361547844] [yield_test_driver]: Undock...
+[INFO] [1796152902.653029207] [yield_test_driver]: Bắt đầu lộ trình [(2.4, -3.43), (7.5, -3.43), (8.6, -1.0)] (react_to_yield=False)
+[INFO] [1796153001.980802276] [yield_test_driver]: KẾT QUẢ: {'label': 'baseline_narrow', 'success': True, 'time_s': 58.4, 'min_human_distance_m': 0.51, 'stops': 0, 'yield_time_s': 0.0, 'resume_delay_s': []}

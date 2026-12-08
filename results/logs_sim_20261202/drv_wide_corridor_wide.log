@@ -1,0 +1,9 @@
+[INFO] [1796153106.406625039] [yield_test_driver]: Undock...
+[INFO] [1796153123.377215913] [yield_test_driver]: Bắt đầu lộ trình [(2.4, 2.675), (7.5, 2.675), (8.6, 1.0)] (react_to_yield=True)
+[INFO] [1796153141.557532193] [yield_test_driver]: >>> YIELD: dừng – người #5 ở phía trước quá gần (0.68 m)
+[INFO] [1796153145.693195354] [yield_test_driver]: >>> CLEAR_TO_RESUME: tiếp tục lộ trình từ waypoint 0
+[INFO] [1796153150.077629138] [yield_test_driver]: >>> YIELD: dừng – người #6 đổi hướng đột ngột, quá gần (0.65 m) -> dừng an toàn
+[INFO] [1796153156.032652936] [yield_test_driver]: >>> CLEAR_TO_RESUME: tiếp tục lộ trình từ waypoint 0
+[INFO] [1796153157.391180589] [yield_test_driver]: >>> YIELD: dừng – người #6 ở phía trước quá gần (0.47 m)
+[INFO] [1796153161.933105812] [yield_test_driver]: >>> CLEAR_TO_RESUME: tiếp tục lộ trình từ waypoint 0
+[INFO] [1796153205.772918482] [yield_test_driver]: KẾT QUẢ: {'label': 'proposed_wide', 'success': True, 'time_s': 50.9, 'min_human_distance_m': 0.58, 'stops': 3, 'yield_time_s': 7.7, 'resume_delay_s': [0.19, 0.19, 0.21]}
